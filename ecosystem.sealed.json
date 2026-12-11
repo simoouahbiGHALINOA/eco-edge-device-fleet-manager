@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-edge-device-fleet-manager",
+  "iv": "M9IzztDAeRrTw3IV",
+  "authTag": "B_d4xtxZ9QJjKCEiPdLJMA",
+  "ciphertext": "iyX7fT2GQmhGbvS2nWeLimtopsoDg7T5rgRfsV4bpdxQEYhI55uIjnntUTnGRa0elL7CGQJrsPjYHJRqvt7mEHJmesjJUCpa9hFWuxKf0UMITQjqPybxYDaZcUdp8bbbfwuh3fQMmSKGrmxtAiw8X5tQGMFfAR2CvLkcgJi-RcjUw_XyDkkv0DG9XhBDHSgF2_chacuX7VTxywguIjnLU4wZvzoAdTELrdwarDZ28Aampr-Y6hvzZSd1uCMJwJ-sw19Mui4hbmhK9SA-E0QsOzaB30V_d-hHtAOHsXL9ivS9pwBcvzuH0E3hpfX7XOoMT-_NAe-q-UNqoxQlq0H9CEtL_sBsoTRPHM1Rnf7QMnPR3T3hSTqnVvDq-OSu9ihsa2PmRbhoYiWhsJcdcq-ajPfM7sW4LY6wTng4UyDwSdTEOLhuxLeHlxw7_Q9E6N2awBrwqoSyh3woBAG-v3HnU_pa5uwNyjjJJGkzEf6R1a2tk-sSe8RLc3teSmsrqnLxzyA5EtoK_KMFLGaF3PfkbbPr43hPXkMpHJzibkj8OOsVDt0vY_dDNS0wINUjvnoarX9U9ASAI8Suqc9Vqk17cq8FzRSrqxHZ6zoAm34lxxy8C-fxlj0Iu3L5BDife9izitRLt_kEhp-_BQt7rphNIJuQRjBR_m_sbpk_X_RUCEVPScQzryes-35wXpc9802h0PirIkvvZYyqrtCQoTlCtXhurY9QJezW4JZrmeU-y4uPbdECD6IIpzuaUJPPisLAkaD8FeAD1mQLw2vhBQ",
+  "encryptedAt": "2026-12-11T06:35:18.073Z"
+}
