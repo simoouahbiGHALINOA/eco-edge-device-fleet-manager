@@ -35,19 +35,21 @@ import TimelinePage from './TimelinePage';
 import MusicPage from './MusicPage';
 import ProtectedUsersPage from './protectedUSERS_root_path_secure/ProtectedUsersPage';
 import RedditAutomationPage from './RedditAutomationPage';
+import { relativeSitePath, sitePath } from './sitePath';
 
 const ThreeBackground = lazy(() => import('./components/ThreeBackground'));
 
 const PROFILE_URL = 'https://github.com/simoouahbiGHALINOA';
 const REPOSITORIES_URL = 'https://github.com/simoouahbiGHALINOA?tab=repositories';
-const PROTECTED_USERS_URL = '/protectedUSERS_root_path_secure/';
+const PROTECTED_USERS_PATH = '/protectedUSERS_root_path_secure/';
+const PROTECTED_USERS_URL = sitePath(PROTECTED_USERS_PATH);
 const SOURCE_URL = 'https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager';
 
 function ThemeModeIcon({ className = '' }: { className?: string }) {
   return (
     <>
-      <img className={`brand-mode-icon brand-logo-dark ${className}`} src="/icons/LOGOO-outline-avatar-white.png" alt="" aria-hidden="true" />
-      <img className={`brand-mode-icon brand-logo-light ${className}`} src="/icons/LOGOO-outline-avatar-black.png" alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-dark ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-white.png')} alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-light ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-black.png')} alt="" aria-hidden="true" />
     </>
   );
 }
@@ -71,9 +73,9 @@ function EcoHeader({
         </button>
         <a className="header-link github-link repositories-link" href={REPOSITORIES_URL} target="_blank" rel="noreferrer" aria-label="View repositories for simoouahbiGHALINOA"><ThemeModeIcon className="header-logo-icon" /><span className="repository-label">simoouahbiGHALINOA</span></a>
         <nav className="header-nav" aria-label="Main navigation">
-          <a href="/">Home</a>
-          <a href="/about.html">About</a>
-          <a href="/timeline.html">Timeline</a>
+          <a href={sitePath('/')}>Home</a>
+          <a href={sitePath('/about.html')}>About</a>
+          <a href={sitePath('/timeline.html')}>Timeline</a>
           <a href="https://0661619230.com/project-history">Project history</a>
         </nav>
       </div>
@@ -97,18 +99,18 @@ function EcoLeftSidebar({ open, onClose }: { open: boolean; onClose: () => void 
         <div className="sidebar-content">
           <div className="sidebar-section-label">Navigation</div>
           <nav className="sidebar-nav" aria-label="ECO pages">
-            <a href="/" className="sidebar-link"><House size={18} /><span>Home</span><ChevronRight size={15} /></a>
-            <a href="/about.html" className="sidebar-link"><Info size={18} /><span>About</span></a>
-            <a href="/timeline.html" className="sidebar-link"><Clock3 size={18} /><span>Work timeline</span></a>
+            <a href={sitePath('/')} className="sidebar-link"><House size={18} /><span>Home</span><ChevronRight size={15} /></a>
+            <a href={sitePath('/about.html')} className="sidebar-link"><Info size={18} /><span>About</span></a>
+            <a href={sitePath('/timeline.html')} className="sidebar-link"><Clock3 size={18} /><span>Work timeline</span></a>
             <a href="https://0661619230.com/project-history" className="sidebar-link"><Clock3 size={18} /><span>Project history</span></a>
-            <a href="/#languages" className="sidebar-link"><Code2 size={18} /><span>Languages &amp; starters</span></a>
-            <a href="/#listen" className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
+            <a href={sitePath('/#languages')} className="sidebar-link"><Code2 size={18} /><span>Languages &amp; starters</span></a>
+            <a href={sitePath('/#listen')} className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
             <div className="sidebar-divider" />
             <a href={SOURCE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><ArrowUpRight size={18} /><span>ECOS-SYS source</span></a>
             <a href={PROFILE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><Github size={18} /><span>GitHub profile</span></a>
             <a href={PROTECTED_USERS_URL} className="sidebar-link"><UserPlus size={18} /><span>Protected users</span></a>
             <a href="https://simoouahbi.github.io/instagram-automation.html" className="sidebar-link" target="_blank" rel="noreferrer"><Instagram size={18} /><span>Instagram Agent</span></a>
-            <a href="/reddit-automation.html" className="sidebar-link"><MessageCircle size={18} /><span>Reddit Agent</span></a>
+            <a href={sitePath('/reddit-automation.html')} className="sidebar-link"><MessageCircle size={18} /><span>Reddit Agent</span></a>
           </nav>
           <p className="sidebar-footnote">A small public starting point for the @eco ecosystem.</p>
         </div>
@@ -149,7 +151,7 @@ function EcoRightSidebar({
           </section>
           <section className="settings-section">
             <h3>Your music</h3>
-            <a className="setting-action" href="/#listen"><AudioLines size={17} /><span>Open your music library</span><ChevronRight size={15} /></a>
+            <a className="setting-action" href={sitePath('/#listen')}><AudioLines size={17} /><span>Open your music library</span><ChevronRight size={15} /></a>
             <p className="settings-note">Private tracks and saved links stay in this browser on this device. They are never uploaded by this site.</p>
           </section>
           <section className="settings-section">
@@ -176,8 +178,8 @@ function HomePage() {
           <div className="hero-actions standardized-actions">
             <a className="primary-button logo-button hero-cta" href="https://0661619230.com"><ThemeModeIcon /> 0661619230.com <ArrowUpRight size={16} /></a>
             <a className="secondary-button hero-cta" href={PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
-            <a className="secondary-button hero-cta" href="/about.html"><Info size={16} /> About <ArrowUpRight size={15} /></a>
-            <a className="secondary-button hero-cta" href="/music.html"><AudioLines size={16} /> Music <ArrowUpRight size={15} /></a>
+            <a className="secondary-button hero-cta" href={sitePath('/about.html')}><Info size={16} /> About <ArrowUpRight size={15} /></a>
+            <a className="secondary-button hero-cta" href={sitePath('/music.html')}><AudioLines size={16} /> Music <ArrowUpRight size={15} /></a>
           </div>
            <SocialFollowWidget />
           <p className="hero-caption">One ecosystem · built in public · powered by curiosity</p>
@@ -201,7 +203,7 @@ function HomePage() {
       <TimelineVideo />
       <section className="content-section source-section">
         <div><span className="eyebrow">WORK TIMELINE</span><h2>Explore the screenshots.</h2><p>Browse dated snapshots of ECOS-SYS work on the dedicated timeline page.</p></div>
-        <a className="secondary-button" href="/timeline.html">View screenshot timeline <ArrowUpRight size={15} /></a>
+        <a className="secondary-button" href={sitePath('/timeline.html')}>View screenshot timeline <ArrowUpRight size={15} /></a>
       </section>
 
       <LanguageShowcase />
@@ -280,7 +282,7 @@ function EcoFooter() {
 export default function App() {
   const [leftOpen, setLeftOpen] = useState(false);
   const [rightOpen, setRightOpen] = useState(false);
-  const [pathname, setPathname] = useState(() => window.location.pathname);
+  const [pathname, setPathname] = useState(() => relativeSitePath(window.location.pathname));
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
     try {
       const saved = window.localStorage.getItem(ECO_STORAGE_KEYS.theme)
@@ -294,11 +296,11 @@ export default function App() {
   const isAbout = pathname.endsWith('/about.html');
   const isTimeline = pathname.endsWith('/timeline.html');
   const isMusic = pathname.endsWith('/music.html');
-  const isProtectedUsers = pathname.startsWith('/protectedUSERS_root_path_secure');
+  const isProtectedUsers = pathname.startsWith(PROTECTED_USERS_PATH);
   const isRedditAutomation = pathname.endsWith('/reddit-automation.html');
 
   useEffect(() => {
-    const appPaths = new Set(['/', '/index.html', '/about.html', '/timeline.html', '/music.html', '/reddit-automation.html', PROTECTED_USERS_URL]);
+    const appPaths = new Set(['/', '/index.html', '/about.html', '/timeline.html', '/music.html', '/reddit-automation.html', PROTECTED_USERS_PATH]);
     const handleNavigation = (event: MouseEvent) => {
       if (
         event.defaultPrevented ||
@@ -313,17 +315,18 @@ export default function App() {
       const anchor = target.closest('a');
       if (!anchor || (anchor.target && anchor.target !== '_self') || anchor.hasAttribute('download')) return;
       const destination = new URL(anchor.href, window.location.href);
-      if (destination.origin !== window.location.origin || !appPaths.has(destination.pathname)) return;
-      if (destination.pathname === window.location.pathname && destination.search === window.location.search) {
+      const destinationPath = relativeSitePath(destination.pathname);
+      if (destination.origin !== window.location.origin || !appPaths.has(destinationPath)) return;
+      if (destinationPath === pathname && destination.search === window.location.search) {
         if (destination.hash !== window.location.hash) return;
         event.preventDefault();
         return;
       }
       event.preventDefault();
       window.history.pushState(null, '', destination.href);
-      setPathname(destination.pathname);
+      setPathname(destinationPath);
     };
-    const handleHistoryNavigation = () => setPathname(window.location.pathname);
+    const handleHistoryNavigation = () => setPathname(relativeSitePath(window.location.pathname));
     document.addEventListener('click', handleNavigation);
     window.addEventListener('popstate', handleHistoryNavigation);
     return () => {

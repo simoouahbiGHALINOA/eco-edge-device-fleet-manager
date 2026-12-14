@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Music2, Pause, Play, Plus, Share2, Shuffle, SkipBack, SkipForward, Square, Trash2, Upload, Volume2, VolumeX, X } from 'lucide-react';
 import { ECO_STORAGE_KEYS, readEcoCookie, readEcoIntegerCookie, setEcoCookie } from '../clientStorage';
+import { sitePath } from '../sitePath';
 import { PUBLIC_PLAYLIST } from '../music/playlist';
 import { addDeviceTracks, chooseAudioFiles, readDeviceTracks, removeDeviceTrack, type StoredDeviceTrack } from '../music/library';
 import {
@@ -1160,7 +1161,7 @@ function ConfiguredMusicPlayer() {
         </section>
       )}
       <button type="button" className="now-playing" onClick={() => setIsOpen((open) => !open)} aria-expanded={isOpen} aria-label="Open music library">
-        <span className="record-icon"><img className={`record-logo${isPlaying ? ' record-logo-playing' : ''}`} src={`/icons/LOGOO-outline-avatar-micro-${recordLogoColor}.png`} alt="" aria-hidden="true" /></span>
+        <span className="record-icon"><img className={`record-logo${isPlaying ? ' record-logo-playing' : ''}`} src={sitePath(`/icons/LOGOO-outline-avatar-micro-${recordLogoColor}.png`)} alt="" aria-hidden="true" /></span>
         <span className={`now-playing-text${isPlaying ? ' now-playing-text-playing' : ''}`}><strong>{activeTrack?.title ?? 'Your music'}</strong><small>{activeTrack?.artist ?? (isReady ? 'Add your first track' : 'Loading library…')}</small></span>
       </button>
       <div className="player-controls">

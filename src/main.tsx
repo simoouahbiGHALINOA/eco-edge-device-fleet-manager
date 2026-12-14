@@ -6,6 +6,7 @@ import './client-theme.css';
 import './profile-layout.css';
 import './protectedUSERS_root_path_secure/protected-users.css';
 import './ecosystem-theme.css';
+import { sitePath } from './sitePath';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
@@ -15,7 +16,7 @@ createRoot(document.getElementById('root')!).render(
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch((error: unknown) => {
+    navigator.serviceWorker.register(sitePath('/sw.js')).catch((error: unknown) => {
       console.warn('Service worker registration failed.', error);
     });
   });

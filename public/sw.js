@@ -1,17 +1,19 @@
 const CACHE_NAME = 'eco-client-pwa-v2';
 const CACHE_PREFIX = 'eco-client-pwa-';
 const LEGACY_CACHE_PREFIXES = ['eco-origin-shell-', 'noa-world-origin-shell-'];
+const APP_BASE_URL = self.registration.scope;
+const appUrl = (path) => new URL(path, APP_BASE_URL).href;
 const SHELL = [
-  '/',
-  '/index.html',
-  '/about.html',
-  '/timeline.html',
-  '/offline.html',
-  '/manifest.webmanifest',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png',
-  '/icons/apple-touch-icon.png',
-];
+  '',
+  'index.html',
+  'about.html',
+  'timeline.html',
+  'offline.html',
+  'manifest.webmanifest',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/apple-touch-icon.png',
+].map(appUrl);
 const STATIC_DESTINATIONS = new Set(['script', 'style', 'image', 'font']);
 
 self.addEventListener('install', (event) => {
@@ -55,8 +57,8 @@ self.addEventListener('fetch', (event) => {
       } catch (error) {
         console.warn('Network navigation failed; serving an offline page.', error);
         const cachedPage = await caches.match(request)
-          || await caches.match('/index.html')
-          || await caches.match('/offline.html');
+          || await caches.match(appUrl('index.html'))
+          || await caches.match(appUrl('offline.html'));
         return cachedPage || new Response('This page is unavailable offline.', {
           status: 503,
           headers: { 'Content-Type': 'text/plain; charset=utf-8' },
@@ -66,7 +68,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (!STATIC_DESTINATIONS.has(request.destination) && url.pathname !== '/manifest.webmanifest') return;
+  if (!STATIC_DESTINATIONS.has(request.destination) && url.href !== appUrl('manifest.webmanifest')) return;
 
   const networkResponse = (async () => {
     const response = await fetch(request);

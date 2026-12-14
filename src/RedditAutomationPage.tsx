@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowLeft, Bot, CheckCircle2, ExternalLink, KeyRound, LoaderCircle, LogOut, Save, Sparkles } from 'lucide-react';
+import { sitePath } from './sitePath';
 
 type Settings = {
   connected: boolean;
@@ -192,7 +193,7 @@ export default function RedditAutomationPage() {
 
   return (
     <main id="main" className="page-main reddit-automation-page" tabIndex={-1}>
-      <a className="reddit-back-link" href="/"><ArrowLeft size={16} /> Back to ECO</a>
+      <a className="reddit-back-link" href={sitePath('/')}><ArrowLeft size={16} /> Back to ECO</a>
       <header className="reddit-page-heading">
         <span className="eyebrow">ECO · REDDIT CONNECTOR</span>
         <h1><span className="gradient-text">Reddit Agent</span> Scheduler</h1>
