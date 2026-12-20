@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: MIT
+// ECO-SYS repository-specific MongoDB schema for eco-edge-device-fleet-manager.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/client"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+// ECO-SYS repository-specific model for eco-edge-device-fleet-manager.
+model EcosysEdgeDeviceFleetManagerProjectRecord {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  recordKey           String
+  recordType          String
+  payload             Json
+  recordedAt          DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, recordType, recordedAt])
+  @@map("eco_edge_device_fleet_manager_projectrecords")
+}
