@@ -1,82 +1,114 @@
-<!-- ECO-SYS LICENSE BRANDING START -->
+﻿# ECO-SYS | EDGE DEVICE FLEET MANAGER
+
+### Rust bounded 🌿 rollout planner 🧭 for 🧩 outdated online 💡 devices | 🧰 ECO-SYS
+
 <p align="center">
-  <a href="https://docs.github.com/en/site-policy"><img src="./public/assets/GIT.png"
-         alt="Git"
-         width="116"
-         height="61"
-         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.0661619230.com"><img src="./public/assets/LOGOO.png"
-         alt="ECO-SYS"
-         width="116"
-         height="116"
-         style="object-fit:scale-down; vertical-align:middle; margin:0px 0px;"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://opensource.org/licenses/MIT"><img src="./public/assets/MIT.png"
-         alt="MIT License"
-         width="116"
-         height="61"
-         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
+  <a href="https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager"><img src="https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem/raw/main/public/assets/GIT.png" width="64" alt="GitHub"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.0661619230.com/"><img src="https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem/raw/main/public/assets/LOGOO.png" width="64" alt="ECO-SYS"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Open%20Source-blue.svg" alt="License"></a>
 </p>
-<!-- ECO-SYS LICENSE BRANDING END -->
 
-<div align="center">
-
-# eco-edge-device-fleet-manager
-
-**ECO-SYS | Edge Device Fleet Manager Project**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager/blob/main/LICENSE.md)
-[![Technology: React and TypeScript](https://img.shields.io/badge/Technology-React%20and%20TypeScript-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager)
-
-</div>
+<p align="center">
+  <strong>EDGE DEVICE FLEET MANAGER | ECO-SYS Engineering | Open Collaboration</strong>
+</p>
 
 ---
 
-## Overview
+## Project Overview
 
-**eco-edge-device-fleet-manager** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
-an independent repository, with its own source, project identity, and release
-history. This README describes this repository specifically; it does not
-replace its project or claim features that are not implemented here.
+**EDGE DEVICE FLEET MANAGER** is a repository in the broader ECO-SYS ecosystem.
 
-## Project layout
+Rust bounded 🌿 rollout planner 🧭 for 🧩 outdated online 💡 devices | 🧰 ECO-SYS
 
-- src/ - application or library source.
-- public/ - static assets, when used by this project.
-- .github/workflows/ - repository automation and CI.
-- LICENSE.md - the license terms applying to this repository.
+This repository is maintained as an independent, focused engineering project. It follows the ECO-SYS principles of modularity, interoperability, reliability, security, and responsible resource use.
+
+---
+
+## Ecosystem
+
+ECO-SYS is a collection of interconnected applications, infrastructure components, developer tools, and research projects. This repository contributes a focused capability to that environment.
+
+- **Repository:** [simoouahbiGHALINOA/eco-edge-device-fleet-manager](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager)
+- **Ecosystem:** [HYPERSCALE-ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+- **Official website:** [0661619230.com](https://www.0661619230.com/)
+
+---
+
+## Architecture Direction
+
+`mermaid
+flowchart LR
+  Source[Repository Source] --> Integration[Shared ECO-SYS Contracts]
+  Integration --> Services[Applications and Services]
+  Services --> Validation[Tests and Validation]
+  Validation --> Delivery[Documentation and Releases]
+`
+
+The repository should be developed and reviewed against explicit contracts and verifiable behavior. Where integrations exist, they should remain documented, observable, and independently testable.
+
+---
+
+## Repository Structure
+
+The current source tree is the authoritative description of implementation details. Common development areas may include source code, tests, documentation, configuration, scripts, and CI workflows.
+
+`	ext
+.
+â”œâ”€â”€ README.md
+â”œâ”€â”€ source and project configuration
+â”œâ”€â”€ tests or validation assets
+â”œâ”€â”€ scripts or automation
+â””â”€â”€ documentation and metadata
+`
+
+---
+
+## Getting Started
+
+1. Clone the repository:
+
+`ash
+git clone https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager.git
+cd eco-edge-device-fleet-manager
+`
+
+2. Review the project configuration and documentation for the required runtime and dependencies.
+3. Install dependencies using the package manager used by this repository.
+4. Run the repository's documented build, test, lint, or development commands.
+
+---
 
 ## Development
 
-The primary implementation technology is **React and TypeScript**.
-
-```powershell
-npm ci
-npm run dev
-npm run build
-```
-
-Run the project-specific CI workflow before publishing changes. Add required
-credentials only through the host's secret manager; do not commit secrets.
-
-## ECO-SYS integration
-
-This repository includes an ecosystem config and an AES-256-GCM sealed config. The
-GitHub Actions workflow uses the repository secret `ECO_ENCRYPTION_KEY` to create
-and verify the encrypted artifact. Keep that key in repository Actions secrets;
-never commit the key itself.
-
-## License
-
-This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager/blob/main/LICENSE.md).
-See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
-for related projects and shared tooling.
+- Keep changes focused and compatible with the existing project structure.
+- Add or update tests for behavioral changes.
+- Do not commit secrets or environment-specific credentials.
+- Document public interfaces and operational requirements.
+- Preserve backward compatibility where practical.
 
 ---
 
-<div align="center">
+## Contributing
 
-[Repository](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager) | [README](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-manager/blob/main/LICENSE.md)
+Contributions are welcome when they improve correctness, usability, maintainability, documentation, security, or interoperability.
 
-</div>
+1. Create a focused branch.
+2. Implement and document the change.
+3. Run the relevant validation commands.
+4. Open a pull request with a clear technical summary.
+
+Please distinguish implemented behavior from proposed or experimental work.
+
+---
+
+## License
+
+See [LICENSE](LICENSE) for the repository's license terms.
+
+---
+
+<p align="center">
+  <strong>ðŸŒ¿ ECO-SYS â€” Build Independently. Integrate Intelligently. Scale Responsibly.</strong>
+</p>
