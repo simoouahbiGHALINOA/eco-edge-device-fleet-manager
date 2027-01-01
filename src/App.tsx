@@ -36,8 +36,8 @@ const SOURCE_URL = 'https://github.com/simoouahbiGHALINOA/eco-edge-device-fleet-
 function ThemeModeIcon({ className = '' }: { className?: string }) {
   return (
     <>
-      <img className={`brand-mode-icon brand-logo-dark ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-white.png')} alt="" aria-hidden="true" />
-      <img className={`brand-mode-icon brand-logo-light ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-black.png')} alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-dark ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-coral.png')} alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-light ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-coral.png')} alt="" aria-hidden="true" />
     </>
   );
 }
