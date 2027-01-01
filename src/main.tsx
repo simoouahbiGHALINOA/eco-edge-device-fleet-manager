@@ -6,6 +6,7 @@ import './client-theme.css';
 import './profile-layout.css';
 import './protectedUSERS_root_path_secure/protected-users.css';
 import './ecosystem-theme.css';
+import './repo-brand.css';
 import { sitePath } from './sitePath';
 
 createRoot(document.getElementById('root')!).render(
